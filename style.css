@@ -1,0 +1,27 @@
+  body{
+    background-image: url(./images/bg2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  } 
+img{
+    position: relative;
+    top: 55px;
+    border-radius: 15px;
+    border: none;
+}
+button{
+    position: relative;
+    top: 30px;
+    left: 20px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 15px;
+    background-color: rgb(76, 184, 226);
+}
+.fishes{
+    position: relative;
+    top: 100px;
+    width: 550px;
+    height: 430px;
+}
